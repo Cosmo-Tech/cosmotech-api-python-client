@@ -98,6 +98,7 @@ __all__ = [
     "RunnerMemberUser",
     "RunnerMembers",
     "RunnerResourceSizing",
+    "RunnerResultMetadata",
     "RunnerRole",
     "RunnerRunTemplateParameterValue",
     "RunnerSecurity",
@@ -215,6 +216,7 @@ if _typing.TYPE_CHECKING:
     from cosmotech_api.models.runner_member_user import RunnerMemberUser as RunnerMemberUser
     from cosmotech_api.models.runner_members import RunnerMembers as RunnerMembers
     from cosmotech_api.models.runner_resource_sizing import RunnerResourceSizing as RunnerResourceSizing
+    from cosmotech_api.models.runner_result_metadata import RunnerResultMetadata as RunnerResultMetadata
     from cosmotech_api.models.runner_role import RunnerRole as RunnerRole
     from cosmotech_api.models.runner_run_template_parameter_value import RunnerRunTemplateParameterValue as RunnerRunTemplateParameterValue
     from cosmotech_api.models.runner_security import RunnerSecurity as RunnerSecurity
@@ -327,6 +329,7 @@ else:
         "RunnerMemberUser": ".models.runner_member_user",
         "RunnerMembers": ".models.runner_members",
         "RunnerResourceSizing": ".models.runner_resource_sizing",
+        "RunnerResultMetadata": ".models.runner_result_metadata",
         "RunnerRole": ".models.runner_role",
         "RunnerRunTemplateParameterValue": ".models.runner_run_template_parameter_value",
         "RunnerSecurity": ".models.runner_security",

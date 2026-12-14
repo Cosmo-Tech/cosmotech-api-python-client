@@ -81,6 +81,7 @@ cosmotech_api/models/runner_member_group.py
 cosmotech_api/models/runner_member_user.py
 cosmotech_api/models/runner_members.py
 cosmotech_api/models/runner_resource_sizing.py
+cosmotech_api/models/runner_result_metadata.py
 cosmotech_api/models/runner_role.py
 cosmotech_api/models/runner_run_template_parameter_value.py
 cosmotech_api/models/runner_security.py
@@ -179,6 +180,7 @@ docs/RunnerMemberGroup.md
 docs/RunnerMemberUser.md
 docs/RunnerMembers.md
 docs/RunnerResourceSizing.md
+docs/RunnerResultMetadata.md
 docs/RunnerRole.md
 docs/RunnerRunTemplateParameterValue.md
 docs/RunnerSecurity.md
@@ -284,6 +286,7 @@ test/test_runner_member_group.py
 test/test_runner_member_user.py
 test/test_runner_members.py
 test/test_runner_resource_sizing.py
+test/test_runner_result_metadata.py
 test/test_runner_role.py
 test/test_runner_run_template_parameter_value.py
 test/test_runner_security.py

@@ -55,6 +55,20 @@ class TestRunnerApi(unittest.TestCase):
         """
         pass
 
+    def test_download_runner_result_file(self) -> None:
+        """Test case for download_runner_result_file
+
+        Download a runner result file
+        """
+        pass
+
+    def test_download_runner_results_archive(self) -> None:
+        """Test case for download_runner_results_archive
+
+        Download runner results archive
+        """
+        pass
+
     def test_get_runner(self) -> None:
         """Test case for get_runner
 
@@ -87,6 +101,13 @@ class TestRunnerApi(unittest.TestCase):
         """Test case for list_runner_permissions
 
         Get the Runner permission by given role
+        """
+        pass
+
+    def test_list_runner_results(self) -> None:
+        """Test case for list_runner_results
+
+        List runner result files metadata
         """
         pass
 
