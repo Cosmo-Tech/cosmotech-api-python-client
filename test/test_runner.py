@@ -88,7 +88,7 @@ class TestRunner(unittest.TestCase):
                     default = '', 
                     access_control_list = [
                         cosmotech_api.models.runner_access_control.RunnerAccessControl(
-                            id = '', 
+                            id = '0', 
                             role = '', )
                         ], )
             )
@@ -129,7 +129,7 @@ class TestRunner(unittest.TestCase):
                     default = '', 
                     access_control_list = [
                         cosmotech_api.models.runner_access_control.RunnerAccessControl(
-                            id = '', 
+                            id = '0', 
                             role = '', )
                         ], ),
         )

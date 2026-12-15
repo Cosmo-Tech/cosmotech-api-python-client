@@ -36,12 +36,12 @@ class TestRunnerAccessControl(unittest.TestCase):
         model = RunnerAccessControl()
         if include_optional:
             return RunnerAccessControl(
-                id = '',
+                id = '0',
                 role = ''
             )
         else:
             return RunnerAccessControl(
-                id = '',
+                id = '0',
                 role = '',
         )
         """

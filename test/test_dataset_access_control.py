@@ -36,12 +36,12 @@ class TestDatasetAccessControl(unittest.TestCase):
         model = DatasetAccessControl()
         if include_optional:
             return DatasetAccessControl(
-                id = '',
+                id = '0',
                 role = ''
             )
         else:
             return DatasetAccessControl(
-                id = '',
+                id = '0',
                 role = '',
         )
         """

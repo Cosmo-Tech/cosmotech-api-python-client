@@ -36,12 +36,12 @@ class TestWorkspaceAccessControl(unittest.TestCase):
         model = WorkspaceAccessControl()
         if include_optional:
             return WorkspaceAccessControl(
-                id = '',
+                id = '0',
                 role = ''
             )
         else:
             return WorkspaceAccessControl(
-                id = '',
+                id = '0',
                 role = '',
         )
         """

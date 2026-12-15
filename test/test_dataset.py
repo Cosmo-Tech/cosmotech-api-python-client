@@ -72,7 +72,7 @@ class TestDataset(unittest.TestCase):
                     default = '', 
                     access_control_list = [
                         cosmotech_api.models.dataset_access_control.DatasetAccessControl(
-                            id = '', 
+                            id = '0', 
                             role = '', )
                         ], )
             )
@@ -112,7 +112,7 @@ class TestDataset(unittest.TestCase):
                     default = '', 
                     access_control_list = [
                         cosmotech_api.models.dataset_access_control.DatasetAccessControl(
-                            id = '', 
+                            id = '0', 
                             role = '', )
                         ], ),
         )

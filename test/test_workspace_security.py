@@ -39,7 +39,7 @@ class TestWorkspaceSecurity(unittest.TestCase):
                 default = '',
                 access_control_list = [
                     cosmotech_api.models.workspace_access_control.WorkspaceAccessControl(
-                        id = '', 
+                        id = '0', 
                         role = '', )
                     ]
             )
@@ -48,7 +48,7 @@ class TestWorkspaceSecurity(unittest.TestCase):
                 default = '',
                 access_control_list = [
                     cosmotech_api.models.workspace_access_control.WorkspaceAccessControl(
-                        id = '', 
+                        id = '0', 
                         role = '', )
                     ],
         )

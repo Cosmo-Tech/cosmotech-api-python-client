@@ -39,7 +39,7 @@ class TestOrganizationSecurity(unittest.TestCase):
                 default = '',
                 access_control_list = [
                     cosmotech_api.models.organization_access_control.OrganizationAccessControl(
-                        id = '', 
+                        id = '0', 
                         role = '', )
                     ]
             )
@@ -48,7 +48,7 @@ class TestOrganizationSecurity(unittest.TestCase):
                 default = '',
                 access_control_list = [
                     cosmotech_api.models.organization_access_control.OrganizationAccessControl(
-                        id = '', 
+                        id = '0', 
                         role = '', )
                     ],
         )

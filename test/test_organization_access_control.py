@@ -36,12 +36,12 @@ class TestOrganizationAccessControl(unittest.TestCase):
         model = OrganizationAccessControl()
         if include_optional:
             return OrganizationAccessControl(
-                id = '',
+                id = '0',
                 role = ''
             )
         else:
             return OrganizationAccessControl(
-                id = '',
+                id = '0',
                 role = '',
         )
         """

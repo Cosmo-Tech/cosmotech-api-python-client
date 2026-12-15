@@ -20,6 +20,7 @@ import json
 
 from pydantic import BaseModel, ConfigDict, Field, StrictStr
 from typing import Any, ClassVar, Dict, List
+from typing_extensions import Annotated
 from typing import Optional, Set
 from typing_extensions import Self
 from pydantic_core import to_jsonable_python
@@ -28,7 +29,7 @@ class DatasetAccessControl(BaseModel):
     """
     a Dataset access control item
     """ # noqa: E501
-    id: StrictStr = Field(description="the identity id")
+    id: Annotated[str, Field(min_length=1, strict=True)] = Field(description="the identity id")
     role: StrictStr = Field(description="a role")
     __properties: ClassVar[List[str]] = ["id", "role"]
 
